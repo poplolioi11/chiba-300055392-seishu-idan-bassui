@@ -1,0 +1,152 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25651917",
+  "concept_doi": "10.5281/zenodo.25651835",
+  "base_archive_sha256": "f7ce030f003fb7c80c879911afcb44fd77881be1037d62bb52ae61b59e45d725",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 19,
+      "unit": "019L05",
+      "start": 6,
+      "end": 7,
+      "before": "發",
+      "after": "発",
+      "decision": "採用",
+      "reason": "上為發字頭，下兩橫有分足，未見弓部。",
+      "source_image_sha256": "218d2ca9fb408691e4532bc1b53101df8e8858ed55d199f7417d9f0a2768778e",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055392/v4/CBUL/CBUL-11007/CBUL-11007-00018.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1831,
+        655,
+        2034,
+        3168
+      ],
+      "bbox_image_sha256": "218d2ca9fb408691e4532bc1b53101df8e8858ed55d199f7417d9f0a2768778e"
+    },
+    {
+      "id": "C002",
+      "frame": 28,
+      "unit": "028L05",
+      "start": 2,
+      "end": 3,
+      "before": "發",
+      "after": "発",
+      "decision": "採用",
+      "reason": "再下發字頭下方省寫，無弓。",
+      "source_image_sha256": "2b572caa3b22cc2e8598957a912aabf300aa951cd4c04bcd1d8fe7e2fd4dd766",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055392/v4/CBUL/CBUL-11007/CBUL-11007-00027.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1745,
+        633,
+        1948,
+        2939
+      ],
+      "bbox_image_sha256": "2b572caa3b22cc2e8598957a912aabf300aa951cd4c04bcd1d8fe7e2fd4dd766"
+    },
+    {
+      "id": "C003",
+      "frame": 28,
+      "unit": "028L05",
+      "start": 18,
+      "end": 19,
+      "before": "發",
+      "after": "発",
+      "decision": "採用",
+      "reason": "該欄下段同一發字省筆形狀，無弓。",
+      "source_image_sha256": "2b572caa3b22cc2e8598957a912aabf300aa951cd4c04bcd1d8fe7e2fd4dd766",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055392/v4/CBUL/CBUL-11007/CBUL-11007-00027.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1745,
+        633,
+        1948,
+        2939
+      ],
+      "bbox_image_sha256": "2b572caa3b22cc2e8598957a912aabf300aa951cd4c04bcd1d8fe7e2fd4dd766"
+    },
+    {
+      "id": "C004",
+      "frame": 34,
+      "unit": "034L08",
+      "start": 19,
+      "end": 20,
+      "before": "藥",
+      "after": "薬",
+      "decision": "採用",
+      "reason": "艸下見白，左右點筆省寫。",
+      "source_image_sha256": "821cd0dad72ccbd20f35377e8ffd67560ad8a87b89d63501d1aa197feef53e65",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055392/v4/CBUL/CBUL-11007/CBUL-11007-00033.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1270,
+        637,
+        1473,
+        3216
+      ],
+      "bbox_image_sha256": "821cd0dad72ccbd20f35377e8ffd67560ad8a87b89d63501d1aa197feef53e65"
+    },
+    {
+      "id": "C005",
+      "frame": 45,
+      "unit": "045L01",
+      "start": 5,
+      "end": 6,
+      "before": "甘",
+      "after": "耳",
+      "decision": "採用",
+      "reason": "苓下右豎出頭，兩短橫，左豎止於下橫。",
+      "source_image_sha256": "33d851cd9f7394d5f8a11f0dbcb038752873c3f1c0a1b738c0e5593949b06a67",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055392/v4/CBUL/CBUL-11007/CBUL-11007-00044.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        2437,
+        517,
+        2640,
+        3138
+      ],
+      "bbox_image_sha256": "33d851cd9f7394d5f8a11f0dbcb038752873c3f1c0a1b738c0e5593949b06a67"
+    },
+    {
+      "id": "C006",
+      "frame": 45,
+      "unit": "045L01",
+      "start": 9,
+      "end": 10,
+      "before": "夏",
+      "after": "反",
+      "decision": "採用",
+      "reason": "辛下折筆及又形，不見自形。",
+      "source_image_sha256": "33d851cd9f7394d5f8a11f0dbcb038752873c3f1c0a1b738c0e5593949b06a67",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055392/v4/CBUL/CBUL-11007/CBUL-11007-00044.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        2437,
+        517,
+        2640,
+        3138
+      ],
+      "bbox_image_sha256": "33d851cd9f7394d5f8a11f0dbcb038752873c3f1c0a1b738c0e5593949b06a67"
+    },
+    {
+      "id": "C007",
+      "frame": 18,
+      "unit": "018L04",
+      "start": 21,
+      "end": 22,
+      "before": "劑",
+      "after": "剤",
+      "decision": "採用",
+      "reason": "調和之下右有刂，左上文形下部省筆。",
+      "source_image_sha256": "dc41746534048f66e462b09e1b6174bbb971435c880dcc95af5b06809ed1d3f2",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055392/v4/CBUL/CBUL-11007/CBUL-11007-00017.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        2009,
+        567,
+        2212,
+        3169
+      ],
+      "bbox_image_sha256": "dc41746534048f66e462b09e1b6174bbb971435c880dcc95af5b06809ed1d3f2"
+    }
+  ]
+}
